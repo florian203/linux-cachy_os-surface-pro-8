@@ -1,15 +1,13 @@
 # linux-cachy_os-surface-pro-8
 Setup Guide and individual Tweaks for Linux CachyOS with Gnome on the Surface 8 Pro
 
-\
+
 
 ## Installation
 1. Installed Cachy OS with the official Installer
 2. Added the linux-surface Kernel (see: https://github.com/linux-surface/linux-surface)
 3. Added internal Camera Support (see: COMING SOON)
 
-\
-\
 
 ## Tweaks (add-ons, fixed some Stylus bugs)
 
@@ -46,7 +44,7 @@ Setup Guide and individual Tweaks for Linux CachyOS with Gnome on the Surface 8 
 - fixed Surface Slim Pen 2 screenshot issue:
   - made an extension that's active while the screenshot window is open and ignores short gaps between stylus touch on touch screen
   - https://github.com/florian203/gnome-screenshot-touch-pen-fix
-- fixed Palm Rejection:\
+- fixed Palm Rejection:
 ```console
 sudo mkdir -p /etc/iptsd.d
 printf '[Touchscreen]\nDisableOnStylus = true\nDisableOnPalm = true\n' | sudo tee /etc/iptsd.d/99-palm.conf
