@@ -13,33 +13,33 @@ Setup Guide and individual Tweaks for Linux CachyOS with Gnome on the Surface 8 
 ## Tweaks (add-ons, fixed some Stylus bugs)
 
 ### Installed Extensions:
-lock-guard@fthx
-dash-to-dock@micxgx.gmail.com
-extension-list@tu.berry
-tiling-assistant@leleat-on-github
-AlphabeticalAppGrid@stuarthayhurst
-logomenu@aryan_k
-monitor@astraext.github.io
-places-menu@gnome-shell-extensions.gcampax.github.com
-tailscale-gnome-qs@tailscale-qs.github.io
-wiggly@mojarch
-wol@mnorlin.se
-todoWidget@Hamza-Djellal.github.com
-custom-command-toggle@storageb.github.com
-gsconnect@andyholmes.github.io
-PrivacyMenu@stuarthayhurst
-top-bar-organizer-plus@shibasishpaul.github.com
-copyous@boerdereinar.dev
-nosleep@ilyasturki.com
-app-hider@lynith.dev
-screen-rotate@shyzus.github.io
-touchup@mityax
-in-picture@filiprund.cz
-shotzy@SamkitJain660.github.io
-gnome-screenshot-touch-pen-fix     -> fixes Surface Slim Pen 2 issues while taking Screenshots
-gnome-osk-on-tap@florian203.github.com     -> fixes not working osk in wayland apps
-codex-usage-indicator@stone.dev (inactive)
-claude-quota@andrearicchi.com (inactive)
+- lock-guard@fthx
+- dash-to-dock@micxgx.gmail.com
+- extension-list@tu.berry
+- tiling-assistant@leleat-on-github
+- AlphabeticalAppGrid@stuarthayhurst
+- logomenu@aryan_k
+- monitor@astraext.github.io
+- places-menu@gnome-shell-extensions.gcampax.github.com
+- tailscale-gnome-qs@tailscale-qs.github.io
+- wiggly@mojarch
+- wol@mnorlin.se
+- todoWidget@Hamza-Djellal.github.com
+- custom-command-toggle@storageb.github.com
+- gsconnect@andyholmes.github.io
+- PrivacyMenu@stuarthayhurst
+- top-bar-organizer-plus@shibasishpaul.github.com
+- copyous@boerdereinar.dev
+- nosleep@ilyasturki.com
+- app-hider@lynith.dev
+- screen-rotate@shyzus.github.io
+- touchup@mityax
+- in-picture@filiprund.cz
+- shotzy@SamkitJain660.github.io
+- gnome-screenshot-touch-pen-fix     -> fixes Surface Slim Pen 2 issues while taking Screenshots
+- gnome-osk-on-tap@florian203.github.com     -> fixes not working osk in wayland apps
+- codex-usage-indicator@stone.dev (inactive)
+- claude-quota@andrearicchi.com (inactive)
 
 ### Fixed Stylus bugs
 - fixed Surface Slim Pen 2 screenshot issue:
