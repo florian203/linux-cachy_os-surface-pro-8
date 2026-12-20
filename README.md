@@ -6,7 +6,7 @@ Setup Guide and individual Tweaks for Linux CachyOS with Gnome on the Surface 8 
 ## Installation
 1. Installed Cachy OS with the official Installer
 2. Added the linux-surface Kernel (see: https://github.com/linux-surface/linux-surface)
-3. Added internal Camera Support (see: COMING SOON)
+3. Added internal Camera Support (see: https://github.com/florian203/ov5693-surface-camera-setup)
 
 
 ## Tweaks (add-ons, fixed some Stylus bugs)
