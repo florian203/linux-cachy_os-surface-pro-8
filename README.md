@@ -35,6 +35,7 @@ Setup Guide and individual Tweaks for Linux CachyOS with Gnome on the Surface 8 
 - `touchup@mityax`
 - `in-picture@filiprund.cz`
 - `shotzy@SamkitJain660.github.io`
+- `hidetopbar@mathieu.bidon.ca`
 - `gnome-screenshot-touch-pen-fix@florian203.github.com` → fixes Surface Slim Pen 2 issues while taking Screenshots
 - `gnome-osk-on-tap@florian203.github.com` → fixes not working osk in wayland apps
 - `codex-usage-indicator@stone.dev` (inactive)
