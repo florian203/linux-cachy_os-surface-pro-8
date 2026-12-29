@@ -28,7 +28,7 @@ Setup Guide and individual Tweaks for Linux CachyOS with Gnome on the Surface 8 
 - `gsconnect@andyholmes.github.io`
 - `PrivacyMenu@stuarthayhurst`
 - `top-bar-organizer-plus@shibasishpaul.github.com`
-- `copyous@boerdereinar.dev`
+- `copyous@boerdereinar.dev` -> custom shortcut super + v (assigned super + m to message overview)
 - `nosleep@ilyasturki.com`
 - `app-hider@lynith.dev`
 - `screen-rotate@shyzus.github.io`
