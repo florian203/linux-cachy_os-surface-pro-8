@@ -52,3 +52,5 @@ Setup Guide and individual Tweaks for Linux CachyOS with Gnome on the Surface 8 
 > sudo systemctl restart 'iptsd@'
 > journalctl -b -u 'iptsd@' --no-pager | grep -i "loading config" | tail
 > ```
+
+### Installed custom Rnote with additional features: https://github.com/florian203-organisation/rnote_ai-generated_features
