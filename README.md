@@ -9,7 +9,7 @@ Setup Guide and individual Tweaks for Linux CachyOS with Gnome on the Surface 8 
 3. Added internal Camera Support (see: https://github.com/florian203/ov5693-surface-camera-setup)
 
 
-## Tweaks (add-ons, fixed some Stylus bugs)
+## Tweaks (add-ons, fixed some bugs)
 
 ### Installed Extensions:
 - `lock-guard@fthx`
@@ -53,4 +53,17 @@ Setup Guide and individual Tweaks for Linux CachyOS with Gnome on the Surface 8 
 > journalctl -b -u 'iptsd@' --no-pager | grep -i "loading config" | tail
 > ```
 
-### Installed custom Rnote with additional features: https://github.com/florian203-organisation/rnote_ai-generated_features
+### Fixed ~3s freeze after user login
+TODO
+
+## Installed custom Rnote with additional features: https://github.com/florian203-organisation/rnote_ai-generated_features
+
+### Added remote Drives with auto mount at startup
+LocalDisk of Windows
+- with default disk application of gnome
+- "nosuid,nodev,nofail,x-gvfs-name=Local%20Disk%20%28Windows%29,uid=1000,gid=1000,dmask=022,fmask=133"
+- mount point: /mnt/localDisk
+
+Google Drive
+- with rclone
+- see gdrive-login.py
